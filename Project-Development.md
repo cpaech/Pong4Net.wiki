@@ -9,3 +9,7 @@ This project uses Gradle to manage it's dependencies (mainly libgdx (see ....EIn
 
 In order to distribute the project you need to create a runnable jar file. To do this, open up a command-terminal navigate to the project folder and run `gradlew lwjgl3:dist`
 The generated JAR file will be located in the lwjgl3/build/libs/ folder. It contains all necessary code as well as all your art assets from the android/assets folder and can be run either by double clicking or on the command line via java -jar jar-file-name.jar
+
+#### Running javadoc
+
+This project uses javadoc to generate documentation. In order to generate the javadoc files run `gradlew javadoc` in your terminal of choice. The resulting html files will be under core\build\docs. 
