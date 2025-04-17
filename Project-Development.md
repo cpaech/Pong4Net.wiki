@@ -1,9 +1,11 @@
 #### Which IDE to use
-Since this project uses Gradle and the standard java project folder structure, this project is incompatible with BlueJ. It is recommended to use something like VSCode and install all suggested extensions.
+Since this project uses Gradle and the standard java project folder structure, this project is incompatible with BlueJ. It is recommended to use something like VSCode and install all suggested extensions. 
 
 ####  Running the project
 
 This project uses Gradle to manage it's dependencies (mainly libgdx (see ....EIntrag)). In order to run this project you need to run the gradle builder which is already packaged with the project. Open a command-terminal navigate to the folder to which you cloned the repository and execute `gradlew lwjgl3:run`
+If you get `Please set the JAVA_HOME variable in your environment to match the
+location of your Java installation.` and have BlueJ installed, run `set JAVA_HOME="C:\Program Files\BlueJ\jdk` and try again. This needs to be done every time you open up a new terminal.
 
 #### Deploying the project
 
